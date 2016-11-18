@@ -2,7 +2,6 @@
 
 ***
 * [[Design|Design]]
-* Design
 * Prototype
 * Model building
 * Details
