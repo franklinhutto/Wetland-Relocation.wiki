@@ -1,4 +1,3 @@
-# Design
 Key Steps:
 * Attribute value table for each layer
 * Layer value table for each layer
