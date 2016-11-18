@@ -2,7 +2,7 @@
 
 ***
 * [[Design|Design]]
-* Prototype
+* [[Prototype|Prototype]]
 * Model building
 * Details
 * Review
